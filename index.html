@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Himalayan Alchemy — Premium Shilajit</title>
+  <meta name="description" content="Explore our curated selection of rare, mineral-rich Shilajit formulations sourced directly from high-altitude Himalayan peaks.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛰️</text></svg>">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu"><span></span></button>
+      <nav class="nav-left" id="navLeft">
+        <a href="#/shop" class="nav-link active" data-page="shop">Shop</a>
+        <a href="#/heritage" class="nav-link" data-page="heritage">Our Heritage</a>
+        <a href="#/science" class="nav-link" data-page="science">Science</a>
+        <a href="#/journal" class="nav-link" data-page="journal">Journal</a>
+      </nav>
+      <a href="#/shop" class="brand">Himalayan Alchemy</a>
+      <div class="header-icons">
+        <button class="icon-btn" id="searchBtn" aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
+        </button>
+        <button class="icon-btn" id="cartBtn" aria-label="Cart">
+          <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="icon-btn" id="accountBtn" aria-label="Account">
+          <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="#/shop" class="nav-link" data-page="shop">Shop</a>
+      <a href="#/heritage" class="nav-link" data-page="heritage">Our Heritage</a>
+      <a href="#/science" class="nav-link" data-page="science">Science</a>
+      <a href="#/journal" class="nav-link" data-page="journal">Journal</a>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main id="app"></main>
+
+  <!-- CART DRAWER -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cd-header">
+      <h2>Your Cart</h2>
+      <button class="cd-close" id="cdClose">&times;</button>
+    </div>
+    <div class="cd-items" id="cdItems"></div>
+    <div class="cd-footer" id="cdFooter">
+      <div class="cd-total">
+        <span>Subtotal</span>
+        <span id="cdTotal">₹0</span>
+      </div>
+      <button class="btn-primary" id="cdCheckout">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- SEARCH MODAL -->
+  <div class="search-modal" id="searchModal">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search products..." autocomplete="off">
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h3>Himalayan Alchemy</h3>
+        <p>Curating the purest Shilajit formulations from high-altitude Himalayan peaks since 2018. Every product is third-party tested for purity and potency.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="#/shop">All Products</a></li>
+          <li><a href="#/shop?cat=resin">Resin</a></li>
+          <li><a href="#/shop?cat=capsules">Capsules</a></li>
+          <li><a href="#/shop?cat=sets">Gift Sets</a></li>
+          <li><a href="#/shop?cat=liquid">Tinctures</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Stay Connected</h3>
+        <p>Subscribe for exclusive offers, wellness tips, and new product launches.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); this.reset(); alert('Subscribed successfully!');">
+          <input type="email" placeholder="Your email" required>
+          <button type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Himalayan Alchemy. All rights reserved.</span>
+      <span>Crafted with intention</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
